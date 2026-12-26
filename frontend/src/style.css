@@ -1,0 +1,13 @@
+:root { font-family: system-ui, sans-serif; color: #172b3a; background: #eef3f6; }
+main { max-width: 760px; margin: 0 auto; padding: 24px; }
+form, nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+input, select, button { font: inherit; padding: 8px 12px; border: 1px solid #9fb3c1; border-radius: 6px; }
+button { cursor: pointer; background: white; color: inherit; }
+button.active, form button:not([type=button]) { background: #14577a; color: white; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 12px; background: white; padding: 12px; margin-bottom: 8px; border-left: 6px solid #14577a; }
+li div { flex: 1; }
+li.INTERVIEW { border-color: #c98a00; }
+li.OFFER { border-color: #238552; }
+li.REJECTED { border-color: #a94442; }
+.error { color: #a12622; }
